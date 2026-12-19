@@ -6,7 +6,7 @@
 
 <br />
 
-University student in Nagano, Japan. Writing code for the web, Minecraft, and VRChat.
+University student in Nagano, Japan.
 
 - Portfolio: [nikomaru.dev](https://www.nikomaru.dev)
 - X: [@nikomaru0102](https://x.com/nikomaru0102)
