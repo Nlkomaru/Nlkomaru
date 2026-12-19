@@ -1,31 +1,41 @@
-<div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-3d.nikomaru.workers.dev/hero.svg?theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-3d.nikomaru.workers.dev/hero.svg?theme=light" />
+  <img alt="nikomaru" width="100%" src="https://github-profile-3d.nikomaru.workers.dev/hero.svg?theme=dark" />
+</picture>
 
-# Hi there 👋
-🧑‍🎓 I'm a university student in Japan
+<br />
 
-## Skills
+University student in Nagano, Japan. Writing code for the web, Minecraft, and VRChat.
 
-### Languages and Frameworks
+- Portfolio: [nikomaru.dev](https://www.nikomaru.dev)
+- X: [@nikomaru0102](https://x.com/nikomaru0102)
+- Zenn: [zenn.dev/nikomaru](https://zenn.dev/nikomaru)
 
-[![My Skills](https://skillicons.dev/icons?i=kotlin,java,go,ts,nextjs&theme=light)](https://skillicons.dev)
+### Stack
 
-### Tools
+Kotlin, Java, Go, TypeScript, Next.js, TanStack Start, Cloudflare Workers, AWS, Azure, Docker, Kubernetes, GitHub Actions, Figma.  
+Currently learning Rust, Blender, and Three.js.
 
-[![My Skills](https://skillicons.dev/icons?i=figma,aws,azure,workers,githubactions,docker,kubernetes,idea,webstorm,vscode,cursor&theme=light&perline=5)](https://skillicons.dev)
+### Things I build
 
-## Learning
+- [nikomaru-portfolio](https://github.com/Nlkomaru/nikomaru-portfolio) — personal site at nikomaru.dev
+- [dragonfly](https://github.com/Nlkomaru/dragonfly) — VRChat screenshot manager
+- [kodou](https://github.com/Nlkomaru/kodou) — BLE heart rate to VRChat OSC
+- [inventia](https://github.com/Nlkomaru/inventia) — inventory management system
+- [nikomaru-vrc](https://github.com/Nlkomaru/nikomaru-vrc) — VRChat portfolio with 3D viewers
+- [sleep-analyze](https://github.com/Nlkomaru/sleep-analyze) — sleep state classification with PyTorch
 
-[![My Skills](https://skillicons.dev/icons?i=rust,blender,threejs,&theme=light)](https://skillicons.dev)
+<br />
 
-## Social
-- [Portfolio](https://www.nikomaru.dev)
-- [Twitter](https://x.com/nikomaru0102)
-- [Zenn](https://zenn.dev/nikomaru)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-3d.nikomaru.workers.dev/stats.svg?theme=dark&amp;user=Nlkomaru" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-3d.nikomaru.workers.dev/stats.svg?theme=light&amp;user=Nlkomaru" />
+  <img alt="stats" width="100%" src="https://github-profile-3d.nikomaru.workers.dev/stats.svg?theme=dark&amp;user=Nlkomaru" />
+</picture>
 
-<details>
-  <summary>GitHub Stats ✨</summary>
-  
-  [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Nlkomaru&langs_count=4)](https://github-stats-extended.vercel.app/api/top-langs?username=Nlkomaru&langs_count=4)
-  [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Nlkomaru&include_all_commits=true)](https://github-stats-extended.vercel.app/api?username=Nlkomaru&include_all_commits=true)
-</details>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-3d.nikomaru.workers.dev/contrib.svg?theme=dark&amp;user=Nlkomaru" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-3d.nikomaru.workers.dev/contrib.svg?theme=light&amp;user=Nlkomaru" />
+  <img alt="activity" width="100%" src="https://github-profile-3d.nikomaru.workers.dev/contrib.svg?theme=dark&amp;user=Nlkomaru" />
+</picture>
