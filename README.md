@@ -110,13 +110,13 @@ University student in Nagano, Japan. Writing code for the web, Minecraft, and VR
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-3d.nikomaru.workers.dev/stats.svg?theme=dark&amp;user=Nlkomaru" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-3d.nikomaru.workers.dev/stats.svg?theme=light&amp;user=Nlkomaru" />
-  <img alt="stats" width="100%" src="https://github-profile-3d.nikomaru.workers.dev/stats.svg?theme=dark&amp;user=Nlkomaru" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-3d.nikomaru.workers.dev/stats.svg?theme=dark&amp;user=Nlkomaru&amp;v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-3d.nikomaru.workers.dev/stats.svg?theme=light&amp;user=Nlkomaru&amp;v=2" />
+  <img alt="stats" width="100%" src="https://github-profile-3d.nikomaru.workers.dev/stats.svg?theme=dark&amp;user=Nlkomaru&amp;v=2" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-3d.nikomaru.workers.dev/contrib.svg?theme=dark&amp;user=Nlkomaru" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-3d.nikomaru.workers.dev/contrib.svg?theme=light&amp;user=Nlkomaru" />
-  <img alt="activity" width="100%" src="https://github-profile-3d.nikomaru.workers.dev/contrib.svg?theme=dark&amp;user=Nlkomaru" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-3d.nikomaru.workers.dev/contrib.svg?theme=dark&amp;user=Nlkomaru&amp;v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-3d.nikomaru.workers.dev/contrib.svg?theme=light&amp;user=Nlkomaru&amp;v=2" />
+  <img alt="activity" width="100%" src="https://github-profile-3d.nikomaru.workers.dev/contrib.svg?theme=dark&amp;user=Nlkomaru&amp;v=2" />
 </picture>
