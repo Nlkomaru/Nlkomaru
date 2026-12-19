@@ -14,6 +14,8 @@ University student in Nagano, Japan. Writing code for the web, Minecraft, and VR
 
 ### Stack
 
+<sub>Languages &amp; Frameworks</sub>
+
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-Kotlin-141414?style=flat-square&amp;logo=kotlin&amp;logoColor=f2f1ed" />
@@ -46,6 +48,9 @@ University student in Nagano, Japan. Writing code for the web, Minecraft, and VR
     <img alt="TanStack Start" src="https://img.shields.io/badge/-TanStack%20Start-141414?style=flat-square&amp;logo=react&amp;logoColor=f2f1ed" />
   </picture>
 </p>
+
+<sub>Infra &amp; Tools</sub>
+
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-Cloudflare%20Workers-141414?style=flat-square&amp;logo=cloudflareworkers&amp;logoColor=f2f1ed" />
@@ -73,8 +78,10 @@ University student in Nagano, Japan. Writing code for the web, Minecraft, and VR
     <img alt="Figma" src="https://img.shields.io/badge/-Figma-141414?style=flat-square&amp;logo=figma&amp;logoColor=f2f1ed" />
   </picture>
 </p>
+
+<sub>Learning</sub>
+
 <p>
-  <sub>Learning —</sub>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/-Rust-141414?style=flat-square&amp;logo=rust&amp;logoColor=f2f1ed" />
     <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/-Rust-f2f0ea?style=flat-square&amp;logo=rust&amp;logoColor=111110" />
