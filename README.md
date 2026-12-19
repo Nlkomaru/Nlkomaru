@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-3d.nikomaru.workers.dev/hero.svg?theme=dark&amp;v=3" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-3d.nikomaru.workers.dev/hero.svg?theme=light&amp;v=3" />
-  <img alt="nikomaru" width="100%" src="https://github-profile-3d.nikomaru.workers.dev/hero.svg?theme=dark&amp;v=3" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-3d.nikomaru.workers.dev/hero.svg?theme=dark&amp;v=4" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-3d.nikomaru.workers.dev/hero.svg?theme=light&amp;v=4" />
+  <img alt="nikomaru" width="100%" src="https://github-profile-3d.nikomaru.workers.dev/hero.svg?theme=dark&amp;v=4" />
 </picture>
 
 <br />
